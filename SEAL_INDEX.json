@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e463-selective-action-2026-11-28": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e463-selective-action-2026-11-28/",
+   "decision_id": "fd_1e64e8463d9a4210918ccfea",
+   "ip_flagged": 0,
+   "merkle_root": "2654a6c705649921a1752b7f66a3e1216b8cb0a0bbfa0c7e8df0957b91465c32",
+   "seal_label": "OMEGA-000000787",
+   "seal_number": 787,
+   "sealed_at": "2026-11-28T15:21:13Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e463s_offline.py: exit 0 \u00b7 2437/2437 checks"
+  }
+ }
+}
